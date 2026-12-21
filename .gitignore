@@ -1,0 +1,35 @@
+# Konfigurasi lokal & data sensitif
+src/main/resources/application.properties
+src/main/resources/application-*.properties
+!src/main/resources/application.properties.example
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.jks
+
+# Hasil build Maven
+target/
+!.mvn/wrapper/maven-wrapper.jar
+
+# File upload lokal
+uploads/
+
+# Log & temporary files
+*.log
+logs/
+
+# Konfigurasi IDE / editor
+.vscode/
+.idea/
+*.iml
+*.iws
+*.ipr
+.project
+.classpath
+.settings/
+
+# File sistem operasi
+.DS_Store
+Thumbs.db
