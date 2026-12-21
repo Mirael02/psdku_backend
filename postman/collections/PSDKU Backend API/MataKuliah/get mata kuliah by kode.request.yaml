@@ -1,0 +1,9 @@
+$kind: http-request
+method: GET
+url: '{{base_url}}/api/mata-kuliah/kode/:kode'
+order: 3000
+pathVariables:
+  - key: kode
+    value: TI101
+auth:
+  type: noauth

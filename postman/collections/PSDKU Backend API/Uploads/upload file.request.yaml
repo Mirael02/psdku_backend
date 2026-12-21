@@ -1,0 +1,18 @@
+$kind: http-request
+method: POST
+url: '{{base_url}}/api/uploads'
+order: 1000
+body:
+  type: formdata
+  content:
+    - key: baseName
+      type: text
+      value: example
+    - key: dirUploads
+      type: text
+      value: berita
+    - key: file
+      type: file
+      src: ''
+auth:
+  type: noauth

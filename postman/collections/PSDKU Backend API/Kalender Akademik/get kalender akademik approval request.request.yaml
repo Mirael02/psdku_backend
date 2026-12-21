@@ -1,0 +1,10 @@
+$kind: http-request
+method: GET
+url: '{{base_url}}/api/kalender_akademik/approvalRequest'
+order: 2000
+queryParams:
+  - key: search
+    value: semester
+    disabled: true
+auth:
+  type: noauth

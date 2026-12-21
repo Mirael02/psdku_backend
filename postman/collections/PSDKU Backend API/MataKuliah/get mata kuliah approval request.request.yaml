@@ -1,0 +1,13 @@
+$kind: http-request
+method: GET
+url: '{{base_url}}/api/mata-kuliah/approvalRequest'
+order: 5000
+queryParams:
+  - key: search
+    value: pemrograman
+    disabled: true
+  - key: kurikulum
+    value: '1'
+    disabled: true
+auth:
+  type: noauth

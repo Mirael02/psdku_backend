@@ -1,0 +1,18 @@
+$kind: http-request
+method: POST
+url: '{{base_url}}/api/user'
+order: 3000
+body:
+  type: urlencoded
+  content:
+    - key: nama
+      value: Admin Baru
+    - key: emailAdmin
+      value: admin.baru@example.com
+    - key: passwordAdmin
+      value: password123
+    - key: role
+      value: admin
+    - key: foto
+      value: ''
+      disabled: true

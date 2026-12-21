@@ -1,0 +1,16 @@
+$kind: http-request
+method: GET
+url: '{{base_url}}/api/berita/id/:id'
+order: 2000
+pathVariables:
+  - key: id
+    value: '{{id}}'
+auth:
+  type: noauth
+scripts:
+  - type: afterResponse
+    language: text/javascript
+    code: |-
+      pm.test('Status code is 200', function () {
+          pm.response.to.have.status(200);
+      });

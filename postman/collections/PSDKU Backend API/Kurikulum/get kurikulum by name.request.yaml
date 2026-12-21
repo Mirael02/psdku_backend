@@ -1,0 +1,9 @@
+$kind: http-request
+method: GET
+url: '{{base_url}}/api/kurikulum/name/:nama'
+order: 3000
+pathVariables:
+  - key: nama
+    value: Kurikulum 2024
+auth:
+  type: noauth

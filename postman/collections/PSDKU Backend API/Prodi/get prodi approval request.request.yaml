@@ -1,0 +1,10 @@
+$kind: http-request
+method: GET
+url: '{{base_url}}/api/prodi/approvalRequest'
+order: 3000
+queryParams:
+  - key: search
+    value: informatika
+    disabled: true
+auth:
+  type: noauth

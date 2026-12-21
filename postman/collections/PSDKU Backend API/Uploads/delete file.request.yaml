@@ -1,0 +1,9 @@
+$kind: http-request
+method: POST
+url: '{{base_url}}/api/uploads/delete?fileUrl=/uploads/berita/example.jpg'
+order: 3000
+queryParams:
+  - key: fileUrl
+    value: /uploads/berita/example.jpg
+auth:
+  type: noauth

@@ -1,0 +1,29 @@
+$kind: http-request
+name: login
+method: POST
+url: '{{base_url}}/api/auth/login'
+order: 1000
+headers:
+  Content-Type: application/json
+body:
+  type: json
+  content: |-
+    {
+      "email": "admin@example.com",
+      "password": "password123"
+    }
+auth:
+  type: noauth
+scripts:
+  - type: afterResponse
+    language: text/javascript
+    code: |-
+      pm.test('Status code is 200', function () {
+          pm.response.to.have.status(200);
+      });
+
+      const json = pm.response.json();
+      if (json && json.accessToken) {
+          pm.collectionVariables.set('token', json.accessToken);
+          pm.environment.set('token', json.accessToken);
+      }
