@@ -1,0 +1,22 @@
+$kind: http-request
+method: PUT
+url: '{{base_url}}/api/approvalRequest/:id/update'
+order: 4000
+headers:
+  Content-Type: application/json
+pathVariables:
+  - key: id
+    value: '{{id}}'
+body:
+  type: json
+  content: |-
+    {
+      "namaTabel": "berita",
+      "action": "update",
+      "status": "pending",
+      "id_user": 1,
+      "payload": {
+        "judul": "Judul Berita Updated",
+        "slug": "judul-berita"
+      }
+    }

@@ -1,0 +1,19 @@
+$kind: http-request
+method: POST
+url: "{{base_url}}/api/jadwal-kelas"
+order: 3000
+headers:
+  Content-Type: application/json
+body:
+  type: json
+  content: |-
+    {
+      "prodi": "Teknologi Informasi",
+      "kelas": "TI-3A",
+      "hari": "Senin",
+      "jamMulai": "10:00",
+      "jamSelesai": "13:50",
+      "mataKuliah": "Pemrograman Web Lanjutan",
+      "dosen": "Dr. Budi Santoso",
+      "ruang": "R.201"
+    }

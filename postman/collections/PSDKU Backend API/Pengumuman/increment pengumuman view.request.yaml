@@ -1,0 +1,9 @@
+$kind: http-request
+method: POST
+url: '{{base_url}}/api/pengumuman/:id/view'
+order: 3000
+pathVariables:
+  - key: id
+    value: '{{id}}'
+auth:
+  type: noauth

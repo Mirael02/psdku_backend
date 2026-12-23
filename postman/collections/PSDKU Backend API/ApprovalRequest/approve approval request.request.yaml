@@ -1,0 +1,10 @@
+$kind: http-request
+method: POST
+url: '{{base_url}}/api/approvalRequest/:id/approve/:namaTabel'
+order: 3000
+description: Requires super_admin role.
+pathVariables:
+  - key: id
+    value: '{{id}}'
+  - key: namaTabel
+    value: berita

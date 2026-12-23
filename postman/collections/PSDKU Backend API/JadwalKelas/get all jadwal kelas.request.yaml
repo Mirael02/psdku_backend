@@ -1,0 +1,23 @@
+$kind: http-request
+method: GET
+url: '{{base_url}}/api/jadwal-kelas'
+order: 1000
+queryParams:
+  - key: prodi
+    value: D3 Teknik Informatika
+    disabled: true
+  - key: kelas
+    value: 1A
+    disabled: true
+  - key: hari
+    value: Senin
+    disabled: true
+auth:
+  type: noauth
+scripts:
+  - type: afterResponse
+    language: text/javascript
+    code: |-
+      pm.test('Status code is 200', function () {
+          pm.response.to.have.status(200);
+      });

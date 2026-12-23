@@ -1,0 +1,14 @@
+$kind: http-request
+method: DELETE
+url: '{{base_url}}/api/jurnal/:id'
+order: 6000
+pathVariables:
+  - key: id
+    value: '{{id}}'
+scripts:
+  - type: afterResponse
+    language: text/javascript
+    code: |-
+      pm.test('Status code is 2xx', function () {
+          pm.expect(pm.response.code).to.be.within(200, 299);
+      });

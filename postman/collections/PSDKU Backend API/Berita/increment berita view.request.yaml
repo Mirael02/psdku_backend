@@ -1,0 +1,9 @@
+$kind: http-request
+method: POST
+url: '{{base_url}}/api/berita/:id/view'
+order: 4000
+pathVariables:
+  - key: id
+    value: '{{id}}'
+auth:
+  type: noauth

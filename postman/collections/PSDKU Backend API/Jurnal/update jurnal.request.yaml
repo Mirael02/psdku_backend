@@ -1,0 +1,25 @@
+$kind: http-request
+method: PUT
+url: '{{base_url}}/api/jurnal/:id'
+order: 5000
+headers:
+  Content-Type: application/json
+pathVariables:
+  - key: id
+    value: '{{id}}'
+body:
+  type: json
+  content: |-
+    {
+      "judul": "Jurnal Contoh (Updated)",
+      "slug": "jurnal-contoh",
+      "gambar": "/uploads/jurnal/contoh.jpg",
+      "link": "https://example.com/jurnal-contoh"
+    }
+scripts:
+  - type: afterResponse
+    language: text/javascript
+    code: |-
+      pm.test('Status code is 2xx', function () {
+          pm.expect(pm.response.code).to.be.within(200, 299);
+      });

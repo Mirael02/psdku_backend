@@ -1,0 +1,24 @@
+$kind: http-request
+method: GET
+url: "{{base_url}}/api/jadwal-kelas/:id?prodi=Teknologi Informasi&kelas=TI-3A"
+queryParams:
+  - key: prodi
+    value: Teknologi Informasi
+    disabled: false
+    description: ""
+  - key: kelas
+    value: TI-3A
+    disabled: false
+    description: ""
+order: 2000
+pathVariables:
+  id: "{{id}}"
+auth:
+  type: noauth
+scripts:
+  - type: afterResponse
+    code: |-
+      pm.test('Status code is 200', function () {
+          pm.response.to.have.status(200);
+      });
+    language: text/javascript

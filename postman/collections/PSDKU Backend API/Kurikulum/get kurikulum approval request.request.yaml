@@ -1,0 +1,16 @@
+$kind: http-request
+method: GET
+url: '{{base_url}}/api/kurikulum/approvalRequest'
+order: 4000
+queryParams:
+  - key: search
+    value: kurikulum
+    disabled: true
+  - key: prodi
+    value: informatika
+    disabled: true
+  - key: kondisi
+    value: aktif
+    disabled: true
+auth:
+  type: noauth

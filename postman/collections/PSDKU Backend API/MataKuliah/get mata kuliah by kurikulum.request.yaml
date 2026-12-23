@@ -1,0 +1,9 @@
+$kind: http-request
+method: GET
+url: '{{base_url}}/api/mata-kuliah/kurikulum/:idKurikulum'
+order: 4000
+pathVariables:
+  - key: idKurikulum
+    value: '{{id}}'
+auth:
+  type: noauth

@@ -44,10 +44,10 @@ public class SecurityConfig {
                         .requestMatchers("/api/uploads/**").permitAll()
                         .requestMatchers("/uploads/**").permitAll()
                         .requestMatchers("/api/auth/login").permitAll()
-                        
+
                         // Protect approval request endpoints for all modules FIRST
                         .requestMatchers("/api/*/approvalRequest/**").authenticated()
-                        
+
                         .requestMatchers("/api/prodi/**").permitAll()
                         .requestMatchers("/api/pengumuman/**").permitAll()
                         .requestMatchers("/api/berita/**").permitAll()
@@ -56,6 +56,7 @@ public class SecurityConfig {
                         .requestMatchers("/api/kurikulum/**").permitAll()
                         .requestMatchers("/api/mata-kuliah/**").permitAll()
                         .requestMatchers("/api/dosen/**").permitAll()
+                        .requestMatchers("/api/jadwal-kelas/**").permitAll()
 
                         // ApprovalRequest: akses dibatasi per operasi
                         .requestMatchers(HttpMethod.GET, "/api/approvalRequest/**").authenticated()

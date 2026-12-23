@@ -1,0 +1,13 @@
+$kind: http-request
+method: GET
+url: '{{base_url}}/api/dosen/approvalRequest'
+order: 2000
+queryParams:
+  - key: search
+    value: budi
+    disabled: true
+  - key: prodi
+    value: informatika
+    disabled: true
+auth:
+  type: noauth

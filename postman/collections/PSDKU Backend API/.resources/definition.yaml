@@ -1,0 +1,12 @@
+$kind: collection
+name: PSDKU Backend API
+auth:
+  type: bearer
+  credentials:
+    - key: token
+      value: '{{token}}'
+variables:
+  - key: base_url
+    value: 'http://localhost:8080'
+  - key: id
+    value: '1'

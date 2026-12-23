@@ -1,0 +1,18 @@
+$kind: http-request
+method: GET
+url: '{{base_url}}/api/download?url=uploads/example.pdf&inline=false'
+order: 1000
+queryParams:
+  - key: url
+    value: uploads/example.pdf
+  - key: inline
+    value: 'false'
+auth:
+  type: noauth
+scripts:
+  - type: afterResponse
+    language: text/javascript
+    code: |-
+      pm.test('Status code is 200', function () {
+          pm.response.to.have.status(200);
+      });
