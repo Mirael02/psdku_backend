@@ -1,0 +1,16 @@
+$kind: http-request
+method: GET
+url: '{{base_url}}/api/berita/approvalRequest'
+order: 5000
+queryParams:
+  - key: search
+    value: berita
+    disabled: true
+  - key: date
+    value: '2025-01-01'
+    disabled: true
+  - key: category
+    value: umum
+    disabled: true
+auth:
+  type: noauth

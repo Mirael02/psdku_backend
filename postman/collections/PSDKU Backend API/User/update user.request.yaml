@@ -1,0 +1,16 @@
+$kind: http-request
+method: PUT
+url: '{{base_url}}/api/user/:id_user'
+order: 4000
+pathVariables:
+  - key: id_user
+    value: '{{id}}'
+body:
+  type: urlencoded
+  content:
+    - key: email
+      value: admin.baru@example.com
+    - key: password
+      value: password123
+    - key: role
+      value: admin

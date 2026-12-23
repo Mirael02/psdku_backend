@@ -1,0 +1,10 @@
+$kind: http-request
+method: GET
+url: '{{base_url}}/api/pmb/approvalRequest'
+order: 2000
+queryParams:
+  - key: search
+    value: pmb
+    disabled: true
+auth:
+  type: noauth

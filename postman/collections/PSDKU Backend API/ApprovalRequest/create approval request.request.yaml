@@ -1,0 +1,26 @@
+$kind: http-request
+method: POST
+url: '{{base_url}}/api/approvalRequest'
+order: 2000
+headers:
+  Content-Type: application/json
+body:
+  type: json
+  content: |-
+    {
+      "namaTabel": "berita",
+      "action": "create",
+      "status": "pending",
+      "id_user": 1,
+      "payload": {
+        "judul": "Judul Berita",
+        "slug": "judul-berita"
+      }
+    }
+scripts:
+  - type: afterResponse
+    language: text/javascript
+    code: |-
+      pm.test('Status code is 2xx', function () {
+          pm.expect(pm.response.code).to.be.within(200, 299);
+      });

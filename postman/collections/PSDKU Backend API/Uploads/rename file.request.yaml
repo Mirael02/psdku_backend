@@ -1,0 +1,11 @@
+$kind: http-request
+method: POST
+url: '{{base_url}}/api/uploads/rename?fileUrl=/uploads/berita/example.jpg&baseName=renamed'
+order: 2000
+queryParams:
+  - key: fileUrl
+    value: /uploads/berita/example.jpg
+  - key: baseName
+    value: renamed
+auth:
+  type: noauth

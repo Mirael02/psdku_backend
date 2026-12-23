@@ -1,0 +1,23 @@
+$kind: http-request
+method: PUT
+url: "{{base_url}}/api/jadwal-kelas/:id"
+order: 4000
+headers:
+  Content-Type: application/json
+pathVariables:
+  - key: id
+    value: "{{id}}"
+    description: ""
+body:
+  type: json
+  content: |-
+    {
+      "prodi": "Teknologi Informasi",
+      "kelas": "1A",
+      "hari": "Senin",
+      "jamMulai": "08:00:00",
+      "jamSelesai": "10:00:00",
+      "mataKuliah": "Pemrograman Dasar",
+      "dosen": "Dr. Budi Santoso",
+      "ruang": "R-101"
+    }
